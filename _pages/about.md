@@ -23,6 +23,8 @@ I'm an Honors student at the University of Connecticut, earning a B.S.E. in Mech
 
 I manage Innovate Labs in the UConn School of Business, where I lead a team of about 20 students and we teach people to use technology like 3D printing, robotics and generative AI. In summer 2025 I was a data engineering intern at LightBoxRE, where I wrote Python tools that read and locate historic maps.
 
+UConn Today profiled my work in [A researcher and mentor](https://today.uconn.edu/2024/10/month-of-discovery-sophia-hatzis-27-a-researcher-and-mentor/).
+
 <style>
   .featured { clear: both; padding-top: 1.5rem; }
   .featured + .projects .card-title { font-size: 1.3rem; }

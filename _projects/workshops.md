@@ -4,7 +4,7 @@ title: "Technology courses and workshops"
 description: "Hands-on sessions for UConn classes and the local community."
 img: assets/img/workshops.png
 category: teaching
-importance: 2
+importance: 5
 ---
 
 I teach technology courses and workshops at the university and for the local community.

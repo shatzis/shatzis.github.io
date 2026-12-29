@@ -4,7 +4,7 @@ title: "Beginner modules for new technology"
 description: "Learning modules on machine learning, the Internet of Things, blockchain and virtual reality."
 img: assets/img/learning-modules.png
 category: teaching
-importance: 3
+importance: 6
 ---
 
 As a Laboratory Specialist at Innovate Labs, I designed modules that help students build skills in unfamiliar technology.
